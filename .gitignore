@@ -1,0 +1,42 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+ENV/
+env/
+.venv/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# PyInstaller
+*.spec
+dist/
+build/
+
+# Test & Coverage
+htmlcov/
+.tox/
+.coverage
+coverage.xml
+.cache/
+pytest_cache/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Other
+*.egg-info/
